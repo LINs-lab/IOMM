@@ -11,6 +11,7 @@
 </p>
 
 <p align="center">
+<a href="https://huggingface.co/StormyX/IOMM">:robot: Models</a> &ensp;
 <a href="https://arxiv.org/abs/2603.16139">:page_facing_up: Paper</a> &ensp;
 <a href="#label-bibliography">:label: BibTeX</a> &ensp;
   <br><br>
@@ -29,9 +30,9 @@ Official PyTorch implementation of IOMM: :trophy: A data-efficient training (bot
 
 [✅] Release the [paper](https://arxiv.org/abs/2603.16139).
 
-[ ] Release **IOMM-B**.
+[✅] Release **IOMM-B**.
 
-[ ] Release inference code.
+[✅] Release inference code.
 
 [ ] Update the paper.
 
@@ -54,7 +55,18 @@ Official PyTorch implementation of IOMM: :trophy: A data-efficient training (bot
 
 :book: Check more detailed features in our [paper](https://arxiv.org/abs/2603.16139)!
 
+## :gear: Inference Demo
 
+Download the pre-trained IOMM-B model from [Hugging Face](https://huggingface.co/StormyX/IOMM).
+
+After downloading the models, please change the `checkpoint_path` in `inference.py:42` to the path of the downloaded IOMM-B model.
+
+Install dependencies and run the inference demo:
+```bash
+# using python 3.11
+pip install -r requirements.txt
+python ./inference.py
+```
 
 ## :rocket: Generalization to open-source UMMs
 

@@ -26,8 +26,8 @@ class Args:
         mlp_ratio=4.0
         use_swiglu=False
         max_length=2048
-        vae_model_name_or_path = '/PATH/TO/dc-ae-f32c32-sana-1.1-diffusers'
-        vlm_model_name_or_path = '/PATH/TO/InternVL3-2B'
+        vae_model_name_or_path = 'mit-han-lab/dc-ae-f32c32-sana-1.1-diffusers'
+        vlm_model_name_or_path = 'OpenGVLab/InternVL3-2B'
     model = ModelArgs()
 
 args = Args()
@@ -59,7 +59,7 @@ print(f"Output directory: {output_base_dir}")
 
 with torch.no_grad():
     demox = model.sample(
-        ["A photo of bench."],
+        ["portrait photo of a girl, photograph, highly detailed face, depth of field"],
         cfg_scale=4.5,
         seed=42,
         height=512,
