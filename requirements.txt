@@ -1,0 +1,13 @@
+torch==2.8.0
+torchvision
+transformers==4.57.6
+diffusers
+safetensors
+einops
+regex
+numpy
+Pillow
+safetensors
+timm
+accelerate
+flash-attn==2.8.3
